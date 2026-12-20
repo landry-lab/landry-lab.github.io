@@ -1,0 +1,12 @@
+kumar_finding_2026:
+  title: "Finding Common Ground: Graded Communal Knowledge in Bluesky Starter Packs"
+  authors:
+    - name: Sagar Kumar
+    - name: Lawrence Swaminathan Xavier Prince
+    - name: Julia Mendelsohn
+    - name: Brooke Foucault Welles
+    - name: Nicholas W. Landry
+  date: 2026-09-17
+  id: 'arXiv:2609.19549, Accepted at the International AAAI Conference on Web and Social Media 2027'
+  preprint: https://arxiv.org/abs/2609.19549
+  code: https://github.com/sagarkumar16/bsky_common_ground

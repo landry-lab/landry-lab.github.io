@@ -1,0 +1,112 @@
+gupta_notd_2026:
+  title: "NotD: The network of the day"
+  authors:
+    - name: Abhay Gupta
+    - name: Jessica Taggart
+    - name: Nicholas W. Landry
+  date: 2026-09-09
+  venue: Connections
+  doi: 10.2478/connections-2026-0005
+  published_url: https://doi.org/10.2478/connections-2026-0005
+  pdf: /assets/docs/publications/2026_Connections_NotD.pdf
+  code: https://github.com/landry-lab/notd
+
+smith_blue_2026:
+  title: "A Blue Start: A large-scale pairwise and higher-order social network dataset"
+  authors:
+    - name: Alyssa Smith
+    - name: Ilya Amburg
+    - name: Sagar Kumar
+    - name: Brooke Foucault Welles
+    - name: Nicholas W. Landry
+  date: 2026-03-03
+  venue: Scientific Data
+  doi: 10.1038/s41597-026-06920-1
+  published_url: https://doi.org/10.1038/s41597-026-06920-1
+  pdf: /assets/docs/publications/2026_ScientificData_blue.pdf
+  preprint: https://arxiv.org/abs/2505.11608
+  code: https://github.com/nwlandry/a-blue-start
+
+coll_hif_2025:
+  title: "HIF: The hypergraph interchange format for higher-order networks"
+  authors:
+    - name: Martín Coll
+    - name: Cliff A. Joslyn
+    - name: Nicholas W. Landry
+    - name: Quintino Francesco Lotito
+    - name: Audun Myers
+    - name: Joshua Pickard
+    - name: Brenda Praggastis
+    - name: Przemysław Szufel
+  date: 2025-12-11
+  venue: Network Science
+  doi: 10.1017/nws.2025.10018
+  published_url: https://doi.org/10.1017/nws.2025.10018
+  pdf: /assets/docs/publications/2025_NetworkScience_HIF.pdf
+  preprint: https://arxiv.org/abs/2507.11520
+  code: https://github.com/pszufe/HIF-standard
+
+hebert-dufresne_stochastic_2025:
+  title: "Stochastic diffusion with approximate master equations with mean-field limits"
+  authors:
+    - name: Laurent Hébert-Dufresne
+    - name: Matthew M. Kling
+    - name: Samuel F. Rosenblatt
+    - name: Stephanie N. Miller
+    - name: P. Alexander Burnham
+    - name: Nicholas W. Landry
+    - name: Nicholas J. Gotelli
+    - name: Brian J. McGill
+  date: 2025-09-10
+  venue: Royal Society Open Science
+  doi: 10.1098/rsos.250726
+  published_url: https://doi.org/10.1098/rsos.250726
+  pdf: /assets/docs/publications/2025_RSOS_stochastic.pdf
+  preprint: http://arxiv.org/abs/2408.07755
+  code: https://github.com/nwlandry/mean-FLAME
+
+landry_correction_2025:
+  title: "Correction to: The simpliciality of higher-order networks"
+  authors:
+    - name: Nicholas W. Landry
+    - name: Jean-Gabriel Young
+    - name: Nicole Eikmeier
+  date: 2025-07-22
+  venue: EPJ Data Science
+  doi: 10.1140/epjds/s13688-025-00557-7
+  published_url: https://doi.org/10.1140/epjds/s13688-025-00557-7
+  pdf: /assets/docs/publications/2025_EPJDataSci_correction.pdf
+
+hebert-dufresne_governance_2025:
+  title: "Governance as a complex, networked, democratic, satisfiability problem"
+  authors:
+    - name: Laurent Hébert-Dufresne
+    - name: Nicholas W. Landry
+    - name: Juniper Lovato
+    - name: Jonathan St-Onge
+    - name: Jean-Gabriel Young
+    - name: Marie-Ève Couture-Ménard
+    - name: Stéphane Bernatchez
+    - name: Catherine Choquette
+    - name: Alan A. Cohen
+  date: 2025-05-01
+  venue: npj Complexity
+  doi: 10.1038/s44260-025-00041-3
+  published_url: https://doi.org/10.1038/s44260-025-00041-3
+  preprint: https://arxiv.org/abs/2412.03421
+  code: https://github.com/nwlandry/governance
+
+landry_reconstructing_2024:
+  title: "Reconstructing networks from simple and complex contagions"
+  authors:
+    - name: Nicholas W. Landry
+    - name: Will Thompson
+    - name: Laurent Hébert-Dufresne
+    - name: Jean-Gabriel Young
+  date: 2024-10-07
+  venue: Physical Review E
+  doi: 10.1103/PhysRevE.110.L042301
+  published_url: https://doi.org/10.1103/PhysRevE.110.L042301
+  pdf: /assets/docs/publications/2024_PhysRevE_reconstructing.pdf
+  preprint: https://doi.org/10.48550/arXiv.2405.00129
+  code: https://github.com/nwlandry/complex-network-reconstruction

@@ -19,10 +19,10 @@ include-in-header:
 toc: false
 ---
 
-The Landry Lab at the University of Virginia studies **how the structure of networks and groups affect the spread of diseases, information, and ideology.**
-We seek to answer questions like, How do groups change the way that contagion spreads?
-How do groups form and fracture?
-How can we use knowledge of the underlying structure of groups to effectively mitigate and optimize the spread of contagion?
+The Landry Lab at the University of Virginia studies **how the structure of networks and groups affects the spread of diseases, information, and ideology.**
+We seek to answer questions like, What are the complex rules governing the spread of contagion?
+How do friends, enemies, and groups shape how contagion spreads?
+How can we use knowledge of these dynamics and network structure to effectively mitigate or optimize the spread of contagion?
 We use tools from network science, mathematical modeling, Bayesian inference, and open-source development to help answer these questions.
 
 
@@ -50,6 +50,7 @@ We are always open to collaboration as well, so reach out if you're interested!
 
 ## Recent News
 
+* **December 2026**: ["Sampling from the hypergraph configuration model"](https://arxiv.org/abs/2612.22473) in collaboration with Yifei (Bell) Luo and Phil Chodrow is posted on arXiv! We introduce computational tools for practically sampling from the hypergraph configuration model.
 * **November 2026**: [Finding Common Ground: Graded Communal Knowledge in Bluesky Starter Packs](https://arxiv.org/abs/2609.19549) by Sagar Kumar, Lawrence Swaminathan Xavier Prince, Julia Mendelsohn, Brooke Foucault Welles, and Prof. Landry has been accepted at [ICWSM 2027](https://www.icwsm.org/2027/index.html)!
 * **November 2026**: Daniel Kaiser is giving a talk at the SIAM Mathematics of Data Science conference in Salt Lake City on the rarity of complex contagion on Bluesky.
 * **November 2026**: Prof. Landry gave a talk at [ASA SLDS 2026](https://asa-slds.github.io/slds2026/) talking about "Cartographic Characterization of Complex Contagions".
@@ -72,6 +73,5 @@ We are always open to collaboration as well, so reach out if you're interested!
 * **March 2026**: New preprint posted! [Higher-order interactions at scientific conferences influence team formation](https://arxiv.org/abs/2603.02571) in collaboration with [Emma Zajdela](https://sites.northwestern.edu/emmazajdela/).
 * **February 2026**: Tyler Long received a College Science Scholars stipend to support summer research in the Landry Lab. Congratulations, Tyler!
 * **January 2026**: Michael Leonard rotates with the Landry Lab as a PhD student. Welcome, Michael!
-* **December 2025**: New article published! [HIF: The hypergraph interchange format for higher-order networks](https://doi.org/10.1017/nws.2025.10018) out in Network Science!
 
 [Older news](news.qmd)

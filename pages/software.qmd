@@ -13,5 +13,5 @@ Our group helps maintain several software resources. These are essential infrast
 #| output: asis
 from utilities import *
 
-load_software_data("../software.yaml")
+load_software_data("../academic-data/software.yaml")
 ```

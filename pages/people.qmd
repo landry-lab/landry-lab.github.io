@@ -196,10 +196,6 @@ Are you interested in any of the lab's [research areas](research.qmd)? If so, se
 
 ## Lab Alumni
 
-### PhD Students
-
-* Ariana Craft
-
 ### Rotation Students
 
 * Michael Leonard, Spring 2026
