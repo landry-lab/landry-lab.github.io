@@ -2,51 +2,52 @@
 title: "Research Areas"
 ---
 
-The Landry Lab studies how pathogens, information, and ideology spread on complex systems.
-We use tools from network science, mathematical modeling, Bayesian inference, and open-source development.
-Our research falls under the broad umbrella of dynamics on complex systems and often examines the interplay between a system's structure and its dynamics.
+One of the most fundamental questions in network science is how complex interaction patterns in a system can give rise to emergent phenomena.
+This is especially important in the spread of pathogens, beliefs, and behavior, where these phenomena may include consensus formation, polarization, and epidemics.
+Not only does the structure of a system influence population-level outcomes, but the complex mechanisms by which contagion spreads can dramatically shape these outcomes.
+**We study how both network structure and contagion mechanisms shape a system's dynamics.**
+Our work centers around three main questions.
 
-## Pairwise and higher-order network structure
+## What are the consequences of heterogeneous contagion mechanisms?
 
-![](/assets/images/simpliciality.svg)
+![](../assets/images/fig1.svg)
 
-Complex systems, which model a collection of entities and their interactions, can be represented using several different mathematical objects. One common representation is a *pairwise network* where one assumes that only two entities may interact at once.
-Many empirical systems, however, often contain interactions between an arbitrary number of entities, also known as *higher-order interactions*. Higher-order networks, also known as *hypergraphs*, can model these higher-order interactions and can thus more accurately capture the structure, and potentially the dynamics, of these systems.
-We study the structure of these social systems and attempt to measure and model them in meaningful ways.
+The dynamics of contagion spread are often framed as a dichotomy.
+Simple contagion, where exposures independently contribute to an individual's probability of infection, is often used to model epidemiological contagion.
+In contrast, the spread of beliefs, behavior, and information, together referred to as *social contagion*, are thought to require peer reinforcement, a mechanism known as *complex contagion*.
+However, evidence suggests that first, simple contagion can look complex when the infection rate is heterogeneous across individuals, and second, that empirical contagion processes can behave differently than both simple and complex paradigms.
+We investigate both heterogeneous transmission in simple contagions and non-canonical spreading processes in the following:
 
-References:
+* **Epidemics in heterogeneous populations:** We have explored how individual-level heterogeneity in infectious traits alters outbreak trajectories and intervention outcomes [^1].
+* **Inference from time-series data:** We have developed a framework that can infer contagion rules from time-series data without assuming *a priori* that they are simple or complex, while reconstructing the underlying transmission network [^2].
+* **Emergent complexity:** We have developed methods for disentangling mechanistic complex contagion from heterogeneous simple contagions which appear complex (which we call *emergent complexity*) and quantifying this complexity [^3].
+* **Complexity of information spread on Bluesky:** We are inferring the diversity of contagion mechanisms on Bluesky to measure how common complex contagion is in large-scale empirical settings.
 
-* [The simpliciality of higher-order networks](https://doi.org/10.1140/epjds/s13688-024-00458-1)
-* [Filtering higher-order datasets](https://doi.org/10.1088/2632-072X/ad253a)
+[^1]: Abhay Gupta and Nicholas W. Landry, ["The interplay of network structure and correlated infectious traits in epidemic models"](https://arxiv.org/abs/2605.12773), *arXiv:2605.12773* (2026).
+[^2]: Nicholas W. Landry, Will Thompson, Laurent Hébert-Dufresne, and Jean-Gabriel Young, ["Reconstructing networks from simple and complex contagions"](https://doi.org/10.1103/PhysRevE.110.L042301), *Physical Review E* (2024).
+[^3]: Katerina Tang, Daniel Kaiser, Will Thompson, Jean-Gabriel Young, Laurent Hébert-Dufresne, and Nicholas W. Landry, ["Emergent contagion complexity: Disentangling mechanistic complexity from correlated heterogeneity"](https://arxiv.org/abs/2607.25139), *arXiv:2607.25139* (2026).
 
-## Inferring network structure
-![](/assets/images/inference.png)
+## How do groups shape collective behavior?
 
-Determining the structure of complex systems is inferential in nature; relationships between entities in that system are deduced from observational data such as paper co-authorship, proximity sensing, and contact tracing.
-For example, time-series data derived from contagion processes can uncover underlying connection patterns by determining which links best explain the system's state transitions.
-We use Bayesian inference to reconstruct networks from all kinds of data: mobility, time-series, contact tracing, and survey data.
+![](../assets/images/fig2.svg)
 
-* [Reconstructing networks from simple and complex contagions](https://doi.org/10.48550/arXiv.2405.00129)
+Much of network science models systems using pairwise interactions, despite many systems intrinsically including group interactions (known as *higher-order interactions*).
+How do these groups change the dynamics of information spread, collective action, and language use?
+We have tackled this question from several different angles.
 
-## The spread of diseases, information, and ideology
+* **Group affiliations on Bluesky:** We have curated a publicly available large-scale Bluesky dataset (user accounts, following network, and Starter Packs) [^4] and have tested how shared group affiliations shape linguistic similarity and "common ground" [^5].
+* **Collective action:** We are quantifying how protests such as #NoKings and #StandUpForScience reshape the social network.
+* **Research infrastructure:** We maintain **XGI** (Comple**X** **G**roup **I**nteractions) [^6] for higher-order network pipelines and **HyperContagion** [^7] for fast contagion simulations on top of XGI.
 
-![](/assets/images/multiplex-contagion.png)
+[^4]: Alyssa Smith, Ilya Amburg, Sagar Kumar, Brooke Foucault Welles, and Nicholas W. Landry, ["A Blue Start: A large-scale pairwise and higher-order social network dataset"](https://doi.org/10.1038/s41597-026-06920-1), *Scientific Data* (2026).
+[^5]: Sagar Kumar, Lawrence Swaminathan Xavier Prince, Julia Mendelsohn, Brooke Foucault Welles, and Nicholas W. Landry, ["Finding Common Ground: Graded Communal Knowledge in Bluesky Starter Packs"](https://arxiv.org/abs/2609.19549), arXiv:2609.19549 (2026).
+[^6]: Nicholas W. Landry, Maxime Lucas, Iacopo Iacopini, Giovanni Petri, Alice C. Schwarze, Alice Patania, and Leo Torres, ["XGI: A Python package for higher-order interaction networks"](https://doi.org/10.21105/joss.05162), *Journal of Open Source Software* (2023).
+[^7]: [HyperContagion](https://hypercontagion.readthedocs.io)
 
-We study how diseases and ideology spread on networks, particularly those including group interactions.
-We bridge the divide between theory and mathematical models and data, by considering expert- and data-informed models.
+## How do complex mechanisms shape network-scale phenomena in biological systems?
 
-References:
+We collaborate closely with experimental and field biologists to test how network and regulatory architecture play out in living systems:
 
-* [On limitations of uniplex networks for modeling multiplex contagion](https://doi.org/10.1371/journal.pone.0279345)
-* [Effect of time-dependent infectiousness on epidemic dynamics](https://doi.org/10.1103/PhysRevE.104.064302)
-* [Opinion disparity in hypergraphs with community structure](https://doi.org/10.1103/PhysRevE.108.034311)
-* [The effect of heterogeneity on hypergraph contagion models](https://doi.org/10.1063/5.0020034)
-
-## Open software
-
- The field of network science bridges across many different disciplines, bringing together theorists, computational scientists, social scientists, and many others, each with vastly different expertise. Open software is essential for facilitating cross-disciplinary collaborations.
-
- References:
-
- * [XGI](https://github.com/xgi-org/xgi)
- * [HyperContagion](https://github.com/nwlandry/hypercontagion)
+* **Gene regulatory networks** (with the [Kasimatis Lab](https://conflictgenomics.com)): We are developing population genetics models demonstrating how shifts in regulatory structure can resolve genetic conflict at a locus.
+* **Cultural transmission in White-Crowned Sparrows** (with the [Larson Lab](https://www.tracyalarson.org)): We are pairing citizen-science audio and observation records with mathematical models to track novel birdsong across migratory networks.
+* **Behavioral networks of Forked Fungus Beetles** (with the [Brodie Lab](https://www.brodielab.org/)): We are using network measures to examine how age structure shapes selection and system-level social behavior.
